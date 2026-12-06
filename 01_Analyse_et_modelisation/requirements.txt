@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+scipy
+pyarrow
+shapely>=2
+pyproj
+scikit-learn
+catboost
+xgboost>=2
+joblib
+packaging
+nbformat
+nbclient
+ipykernel
+jupyter
